@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>فرار تا قلب من ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="startScreen" class="screen">
+    <div class="logo">❤️</div>
+    <h1>فرار تا قلب من</h1>
+    <p>ببینم چقدر می‌تونی فرار کنی 😏</p>
+    <button onclick="startGame()">شروع بازی</button>
+</div>
+
+
+<div id="gameScreen" class="hidden">
+
+    <div class="hud">
+        <span>❤️ امتیاز: <b id="score">0</b></span>
+    </div>
+
+    <div id="gameArea">
+
+        <div id="player">👩🏻</div>
+
+        <div id="heart">❤️</div>
+
+        <div id="obstacle">💣</div>
+
+        <div id="ground"></div>
+
+    </div>
+
+    <div class="hint">
+        👆 صفحه را لمس کن تا بپری
+    </div>
+
+</div>
+
+
+<div id="endScreen" class="screen hidden">
+
+    <div class="logo">💖</div>
+
+    <h1>باختی! 😂</h1>
+
+    <p>
+        امتیازت:
+        <b id="finalScore">0</b>
+    </p>
+
+    <h2>ولی هنوز دوستت دارم ❤️</h2>
+
+    <button onclick="location.reload()">
+        دوباره بازی کن
+    </button>
+
+</div>
+
+
+<script src="game.js"></script>
+
+</body>
+</html>
